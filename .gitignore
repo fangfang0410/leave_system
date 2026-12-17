@@ -1,0 +1,20 @@
+# Local configuration & credentials (MUST NOT be committed)
+config.local.php
+.env
+.env.*
+
+# Logs & runtime temp files
+*.log
+*_debug.txt
+
+# Dependencies & tooling
+vendor/
+node_modules/
+.codex/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
